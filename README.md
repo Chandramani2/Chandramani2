@@ -39,7 +39,17 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-### 🐍 Contributions
+### 📊 GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D contribution stats" src="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/profile-3d-contrib/profile-night-rainbow.svg" />
+  </picture>
+</p>
+
+### 🐍 Contribution Snake
 
 <p align="center">
   <picture>
