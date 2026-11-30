@@ -10,16 +10,16 @@
   <img src="https://komarev.com/ghpvc/?username=Chandramani2&style=for-the-badge&color=00C6FF&labelColor=0d1117&label=Profile+Views" />
 </p>
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:0072ff,100:7b2ff7&height=4" />
+<img width="100%" src="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/assets/divider.svg" />
 
 <img align="right" width="250" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="32" height="32" align="center" /> What I do</h2>
 
-- 🤖 **AI agents in production:** multi-agent routing, document intelligence, LLM evals
-- ⚙️ **Workflow engines:** state machines, approval chains, SLAs at enterprise scale
-- 🏗️ **Distributed backends:** multi-tenant APIs, event streaming, CDC, caching
-- ☁️ **Cloud native:** Docker, Kubernetes, CI/CD, observability on AWS
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="20" /> **AI agents in production:** multi-agent routing, document intelligence, LLM evals
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20" /> **Workflow engines:** state machines, approval chains, SLAs at enterprise scale
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Building%20Construction.png" width="20" /> **Distributed backends:** multi-tenant APIs, event streaming, CDC, caching
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="20" /> **Cloud native:** Docker, Kubernetes, CI/CD, observability on AWS
 
 <br clear="right" />
 
@@ -27,14 +27,14 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/Chandramani2/HLD"><b>🏛️<br/>HLD Playbook</b></a><br/><sub>System design trade-offs</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Chandramani2/DesignPatterns"><b>🧩<br/>Design Patterns</b></a><br/><sub>GoF + LLD in Java</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Chandramani2/SpringBoot"><b>🌱<br/>Spring Boot Apps</b></a><br/><sub>K8s · Debezium CDC</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/Chandramani2/Data-Structures"><b>🧮<br/>DSA</b></a><br/><sub>200+ problems</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Chandramani2/HLD"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Classical%20Building.png" width="44" /><br/><b>HLD Playbook</b></a><br/><sub>System design trade-offs</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Chandramani2/DesignPatterns"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="44" /><br/><b>Design Patterns</b></a><br/><sub>GoF + LLD in Java</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Chandramani2/SpringBoot"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="44" /><br/><b>Spring Boot Apps</b></a><br/><sub>K8s · Debezium CDC</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/Chandramani2/Data-Structures"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Abacus.png" width="44" /><br/><b>DSA</b></a><br/><sub>200+ problems</sub></td>
   </tr>
 </table>
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:0072ff,100:7b2ff7&height=4" />
+<img width="100%" src="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/assets/divider.svg" />
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" height="32" align="center" /> Tech Stack</h2>
 
@@ -53,7 +53,7 @@
 
 </div>
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,50:0072ff,100:7b2ff7&height=4" />
+<img width="100%" src="https://raw.githubusercontent.com/Chandramani2/Chandramani2/master/assets/divider.svg" />
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" height="32" align="center" /> GitHub Stats</h2>
 
