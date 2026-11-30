@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Chandramani&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Backend%20·%20AI%20Agents%20·%20Distributed%20Systems&descAlignY=60&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00c6ff,50:0072ff,100:7b2ff7&section=header&text=Chandramani&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Software%20Engineer%20%C2%B7%20AI%20Agents%20%C2%B7%20Distributed%20Systems&descAlignY=56&descSize=19" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=620&height=50&lines=Software+Engineer+%40+Zavo+%28Valorant%29;Building+AI+agents+for+enterprise;NIT+Trichy+%2721+%C2%B7+5%2B+years" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=620&height=50&lines=Software+Engineer+%40+Zavo;Building+AI+agents+for+enterprise;NIT+Trichy+%2721+%C2%B7+5%2B+years" alt="typing" />
 </p>
 
 <p align="center">
@@ -59,4 +59,4 @@
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&fontAlignY=70&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:7b2ff7,50:0072ff,100:00c6ff&section=footer&text=Let's%20build%20something%20great%20%F0%9F%9A%80&fontSize=24&fontColor=ffffff&fontAlignY=68&animation=twinkling" />
