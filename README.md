@@ -12,30 +12,40 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<img align="right" width="260" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+<img align="right" width="250" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
 
 ### ⚡ What I do
 
-- 🤖 **LLM agents** in production: routing, doc intelligence, evals
-- ⚙️ **Workflow & approvals engine** for enterprise procurement
-- 🏗️ **Multi-tenant backends** on AWS & Kubernetes
-- 🎯 Clean, tested, observable code
+- 🤖 **AI agents in production:** multi-agent routing, document intelligence, LLM evals
+- ⚙️ **Workflow engines:** state machines, approval chains, SLAs at enterprise scale
+- 🏗️ **Distributed backends:** multi-tenant APIs, event streaming, CDC, caching
+- ☁️ **Cloud native:** Docker, Kubernetes, CI/CD, observability on AWS
 
 <br clear="right" />
+
+### 📌 Featured
+
+| | Repo | What's inside |
+|:-:|:--|:--|
+| 🏛️ | [**HLD Playbook**](https://github.com/Chandramani2/HLD) | System design trade-offs: caching, queues, rate limiting, idempotency |
+| 🧩 | [**Design Patterns**](https://github.com/Chandramani2/DesignPatterns) | All GoF patterns + LLD problems in Java |
+| 🌱 | [**Spring Boot Apps**](https://github.com/Chandramani2/SpringBoot) | Microservices on Docker & Kubernetes, Debezium CDC |
+| 🧮 | [**DSA**](https://github.com/Chandramani2/Data-Structures) | 200+ solved problems in C++ & Java |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ### 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,go,py,java,nestjs,nextjs,react,redux,prisma,postgres,mongodb,redis,elasticsearch,kafka,rabbitmq,aws,kubernetes,docker,githubactions,grafana,prometheus,git&perline=11" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=ts,java,go,py,cpp,ruby" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=nestjs,spring,nodejs,django,fastapi,rails" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=nextjs,react,redux" /> |
+| **Data** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=postgres,mysql,mongodb,redis,elasticsearch,cassandra,dynamodb,prisma" /> |
+| **Streaming** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=kafka,rabbitmq" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=aws,kubernetes,docker,githubactions,jenkins,nginx,linux" /> |
+| **Observability** | <img src="https://skillicons.dev/icons?theme=dark&perline=12&i=grafana,prometheus" /> <img height="48" src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" /> <img height="48" src="https://img.shields.io/badge/New%20Relic-1CE783?style=for-the-badge&logo=newrelic&logoColor=black" /> |
+| **AI / LLM** | <img height="48" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img height="48" src="https://img.shields.io/badge/Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" /> <img height="48" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" /> |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
